@@ -13,9 +13,10 @@ I'm a second year [Genomic Sciences](https://www.lcg.unam.mx/) undergrad at [UNA
 - Transcriptomics and regulatory network analysis
 - Scientific computing and reproducible research
 - Programming and algorithms development
-- Statisics
+- Stadistics and satdistic modeling
 - Mathematical modeling
-- Biochemestry models 
+- Biochemestry models
+- Inmunology
 - Neurocience 
 - Epigenetics 
 - Development and stem cells
@@ -34,7 +35,7 @@ I'm a second year [Genomic Sciences](https://www.lcg.unam.mx/) undergrad at [UNA
 - **Tools**: bcftools,samtools,PLINK,SQL,EdgeR, Deseq2, NOIseq, BLAST, HMMER.
 
 
-- **Methods**: Diferential expression analysis, Sequence Alignment &  Genome Assembly, Phylogenetics, Data Science & Machine Learning
+- **Methods**: Diferential expression analysis, Sequence Alignment &  Genome Assembly, Phylogenetics, Data Science & Machine Learning.
 
 
 ## Development & Environments:
@@ -42,6 +43,8 @@ I'm a second year [Genomic Sciences](https://www.lcg.unam.mx/) undergrad at [UNA
 - Conda
 - Jupyter Notebooks
 - R Markdown
+- Quarto Markdown
+- Cluster manage and querys
 - Academic background
 
 ---
@@ -51,9 +54,9 @@ Undergraduate student – Genomic Sciences
 [Center for Genomic Sciences – UNAM](https://www.ccg.unam.mx/en/) - 2024–present
 
 ## Languages:
-Spanish: native
-English: full professional proficiency
-French: elementary proficiency 
+- Spanish: native
+- English: full professional proficiency
+- French: elementary proficiency 
 
 ---
 
